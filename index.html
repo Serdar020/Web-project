@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My First Page</title>
+
+  <!-- Подключаем CSS внутри тега style -->
+  <style>
+    /* Стиль для всего тела страницы */
+    body {
+      font-family: Arial, sans-serif; /* Шрифт страницы */
+      background-color: #f0f8ff;       /* Цвет фона */
+      text-align: center;               /* Выравнивание текста по центру */
+      padding-top: 50px;                /* Отступ сверху */
+    }
+
+    /* Стиль для заголовка */
+    h1 {
+      color: #2e8b57;                   /* Зеленый цвет текста */
+    }
+
+    /* Стиль для кнопки */
+    button {
+      background-color: #ff6347;        /* Цвет кнопки */
+      color: white;                      /* Цвет текста кнопки */
+      border: none;                      /* Без рамки */
+      padding: 15px 30px;                /* Внутренние отступы */
+      font-size: 16px;                   /* Размер текста */
+      border-radius: 8px;                /* Скругление углов */
+      cursor: pointer;                   /* Курсор при наведении */
+      transition: 0.3s;                  /* Плавная анимация */
+    }
+
+    /* Эффект при наведении мышки */
+    button:hover {
+      background-color: #ff4500;         /* Темнее при наведении */
+      transform: scale(1.1);             /* Увеличение кнопки */
+    }
+  </style>
+</head>
+<body>
+  <h1>Привет, Serdar!</h1>
+  <p>Моя первая стильная страница с кнопкой</p>
+
+  <!-- Кнопка -->
+  <button id="myButton">Нажмите!</button>
+
+  <!-- JavaScript -->
+  <script>
+    // Получаем кнопку по её ID
+    const button = document.getElementById('myButton');
+
+    // Добавляем обработчик события при клике
+    button.addEventListener('click', () => {
+      alert('Вы нажали на кнопку!'); // Появление уведомления
+    });
+  </script>
+</body>
+</html>
